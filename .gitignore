@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode build output and per-user state
+build/
+DerivedData/
+*.xcarchive
+xcuserdata/
+.swift-cache/
+*.ipa
+*.dmg
+
+# Signing material and secrets
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Your own journal exports (keep personal data out of the repo)
+gym-history-*.json
+journal*.json
+!tests/fixtures/*.json

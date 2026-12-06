@@ -1,0 +1,1406 @@
+{
+  "version": 3,
+  "seedVersion": "fictional-demo-v1",
+  "importedSeeds": [
+    "fictional-demo-v1"
+  ],
+  "sessions": [
+    {
+      "id": "demo-day-2026-09-21",
+      "date": "2026-09-21",
+      "muscles": [
+        "Chest",
+        "Tricep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-09-21-bench",
+          "name": "Flat barbell bench press",
+          "muscle": "Chest",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 45,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 42.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 42.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-09-21-pushdown",
+          "name": "Triceps cable pushdown",
+          "muscle": "Tricep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 17.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 15,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 15,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-09-23",
+      "date": "2026-09-23",
+      "muscles": [
+        "Back",
+        "Bicep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-09-23-pulldown",
+          "name": "Lat pulldown",
+          "muscle": "Back",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 40,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 37.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 37.5,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-09-23-curl",
+          "name": "Barbell curl",
+          "muscle": "Bicep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 20,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 17.5,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 17.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-09-25",
+      "date": "2026-09-25",
+      "muscles": [
+        "Legs",
+        "Shoulders",
+        "Abs"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-09-25-squat",
+          "name": "Squat",
+          "muscle": "Legs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 50,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 47.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 47.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-09-25-press",
+          "name": "Seated shoulder press",
+          "muscle": "Shoulders",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 20,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 17.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 17.5,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-09-25-plank",
+          "name": "Cable crunch",
+          "muscle": "Abs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 15,
+              "reps": 12,
+              "unit": "kg"
+            },
+            {
+              "load": 15,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-09-28",
+      "date": "2026-09-28",
+      "muscles": [
+        "Chest",
+        "Tricep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-09-28-bench",
+          "name": "Flat barbell bench press",
+          "muscle": "Chest",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 47.5,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 45,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 45,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-09-28-pushdown",
+          "name": "Triceps cable pushdown",
+          "muscle": "Tricep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 20,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 17.5,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 17.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-09-30",
+      "date": "2026-09-30",
+      "muscles": [
+        "Back",
+        "Bicep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-09-30-pulldown",
+          "name": "Lat pulldown",
+          "muscle": "Back",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 42.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 40,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 40,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-09-30-curl",
+          "name": "Barbell curl",
+          "muscle": "Bicep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 22.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 20,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 20,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-02",
+      "date": "2026-10-02",
+      "muscles": [
+        "Legs",
+        "Shoulders",
+        "Abs"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-02-squat",
+          "name": "Squat",
+          "muscle": "Legs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 55,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 52.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 52.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-02-press",
+          "name": "Seated shoulder press",
+          "muscle": "Shoulders",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 22.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 20,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 20,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-02-plank",
+          "name": "Cable crunch",
+          "muscle": "Abs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 17.5,
+              "reps": 12,
+              "unit": "kg"
+            },
+            {
+              "load": 17.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-05",
+      "date": "2026-10-05",
+      "muscles": [
+        "Chest",
+        "Tricep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-05-bench",
+          "name": "Flat barbell bench press",
+          "muscle": "Chest",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 50,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 47.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 47.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-05-pushdown",
+          "name": "Triceps cable pushdown",
+          "muscle": "Tricep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 22.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 20,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 20,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-07",
+      "date": "2026-10-07",
+      "muscles": [
+        "Back",
+        "Bicep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-07-pulldown",
+          "name": "Lat pulldown",
+          "muscle": "Back",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 45,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 42.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 42.5,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-07-curl",
+          "name": "Barbell curl",
+          "muscle": "Bicep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 25,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 22.5,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 22.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-09",
+      "date": "2026-10-09",
+      "muscles": [
+        "Legs",
+        "Shoulders",
+        "Abs"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-09-squat",
+          "name": "Squat",
+          "muscle": "Legs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 60,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 57.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 57.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-09-press",
+          "name": "Seated shoulder press",
+          "muscle": "Shoulders",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 25,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 22.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 22.5,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-09-plank",
+          "name": "Cable crunch",
+          "muscle": "Abs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 20,
+              "reps": 12,
+              "unit": "kg"
+            },
+            {
+              "load": 20,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-12",
+      "date": "2026-10-12",
+      "muscles": [
+        "Chest",
+        "Tricep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-12-bench",
+          "name": "Flat barbell bench press",
+          "muscle": "Chest",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 52.5,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 50,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 50,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-12-pushdown",
+          "name": "Triceps cable pushdown",
+          "muscle": "Tricep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 25,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 22.5,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 22.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-14",
+      "date": "2026-10-14",
+      "muscles": [
+        "Back",
+        "Bicep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-14-pulldown",
+          "name": "Lat pulldown",
+          "muscle": "Back",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 47.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 45,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 45,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-14-curl",
+          "name": "Barbell curl",
+          "muscle": "Bicep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 27.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 25,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 25,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-16",
+      "date": "2026-10-16",
+      "muscles": [
+        "Legs",
+        "Shoulders",
+        "Abs"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-16-squat",
+          "name": "Squat",
+          "muscle": "Legs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 65,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 62.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 62.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-16-press",
+          "name": "Seated shoulder press",
+          "muscle": "Shoulders",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 27.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 25,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 25,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-16-plank",
+          "name": "Cable crunch",
+          "muscle": "Abs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 22.5,
+              "reps": 12,
+              "unit": "kg"
+            },
+            {
+              "load": 22.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-19",
+      "date": "2026-10-19",
+      "muscles": [
+        "Chest",
+        "Tricep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-19-bench",
+          "name": "Flat barbell bench press",
+          "muscle": "Chest",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 55,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 52.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 52.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-19-pushdown",
+          "name": "Triceps cable pushdown",
+          "muscle": "Tricep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 27.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 25,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 25,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-21",
+      "date": "2026-10-21",
+      "muscles": [
+        "Back",
+        "Bicep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-21-pulldown",
+          "name": "Lat pulldown",
+          "muscle": "Back",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 50,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 47.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 47.5,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-21-curl",
+          "name": "Barbell curl",
+          "muscle": "Bicep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 30,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 27.5,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 27.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-23",
+      "date": "2026-10-23",
+      "muscles": [
+        "Legs",
+        "Shoulders",
+        "Abs"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-23-squat",
+          "name": "Squat",
+          "muscle": "Legs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 70,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 67.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 67.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-23-press",
+          "name": "Seated shoulder press",
+          "muscle": "Shoulders",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 30,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 27.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 27.5,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-23-plank",
+          "name": "Cable crunch",
+          "muscle": "Abs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 25,
+              "reps": 12,
+              "unit": "kg"
+            },
+            {
+              "load": 25,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-26",
+      "date": "2026-10-26",
+      "muscles": [
+        "Chest",
+        "Tricep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-26-bench",
+          "name": "Flat barbell bench press",
+          "muscle": "Chest",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 57.5,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 55,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 55,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-26-pushdown",
+          "name": "Triceps cable pushdown",
+          "muscle": "Tricep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 30,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 27.5,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 27.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-28",
+      "date": "2026-10-28",
+      "muscles": [
+        "Back",
+        "Bicep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-28-pulldown",
+          "name": "Lat pulldown",
+          "muscle": "Back",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 52.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 50,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 50,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-28-curl",
+          "name": "Barbell curl",
+          "muscle": "Bicep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 32.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 30,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 30,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-10-30",
+      "date": "2026-10-30",
+      "muscles": [
+        "Legs",
+        "Shoulders",
+        "Abs"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-10-30-squat",
+          "name": "Squat",
+          "muscle": "Legs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 75,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 72.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 72.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-30-press",
+          "name": "Seated shoulder press",
+          "muscle": "Shoulders",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 32.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 30,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 30,
+              "reps": 11,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-10-30-plank",
+          "name": "Cable crunch",
+          "muscle": "Abs",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 27.5,
+              "reps": 12,
+              "unit": "kg"
+            },
+            {
+              "load": 27.5,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "demo-day-2026-11-02",
+      "date": "2026-11-02",
+      "muscles": [
+        "Chest",
+        "Tricep"
+      ],
+      "exercises": [
+        {
+          "id": "demo-2026-11-02-bench",
+          "name": "Flat barbell bench press",
+          "muscle": "Chest",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 60,
+              "reps": 8,
+              "unit": "kg"
+            },
+            {
+              "load": 57.5,
+              "reps": 9,
+              "unit": "kg"
+            },
+            {
+              "load": 57.5,
+              "reps": 10,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "id": "demo-2026-11-02-pushdown",
+          "name": "Triceps cable pushdown",
+          "muscle": "Tricep",
+          "unit": "kg",
+          "notes": "",
+          "pain": false,
+          "sets": [
+            {
+              "load": 32.5,
+              "reps": 10,
+              "unit": "kg"
+            },
+            {
+              "load": 30,
+              "reps": 11,
+              "unit": "kg"
+            },
+            {
+              "load": 30,
+              "reps": 12,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "notes": "Felt strong and finished every set."
+    }
+  ],
+  "review": [],
+  "profile": {
+    "height": 172,
+    "experience": "About 18 months",
+    "goals": "Build strength and train three days a week.",
+    "equipment": "Barbell, dumbbells, cable machine and squat rack.",
+    "baselineWeight": 72.4,
+    "baselineNote": "Starting weight before this training block.",
+    "painNote": "No current discomfort."
+  },
+  "measurements": [
+    {
+      "date": "2026-09-21",
+      "weight": 72.4,
+      "waist": 82,
+      "arm": 31
+    },
+    {
+      "date": "2026-10-05",
+      "weight": 72,
+      "waist": 81.5,
+      "arm": 31.2
+    },
+    {
+      "date": "2026-10-19",
+      "weight": 71.6,
+      "waist": 81,
+      "arm": 31.5
+    },
+    {
+      "date": "2026-11-02",
+      "weight": 71.3,
+      "waist": 80.5,
+      "arm": 31.7
+    }
+  ],
+  "templates": {
+    "Chest": [
+      {
+        "id": "demo-default-Chest-0",
+        "name": "Flat barbell bench press",
+        "unit": "kg",
+        "notes": ""
+      },
+      {
+        "id": "demo-default-Chest-1",
+        "name": "Incline dumbbell press",
+        "unit": "kg",
+        "notes": ""
+      }
+    ],
+    "Back": [
+      {
+        "id": "demo-default-Back-0",
+        "name": "Lat pulldown",
+        "unit": "kg",
+        "notes": ""
+      },
+      {
+        "id": "demo-default-Back-1",
+        "name": "One-arm dumbbell row",
+        "unit": "kg",
+        "notes": ""
+      }
+    ],
+    "Tricep": [
+      {
+        "id": "demo-default-Tricep-0",
+        "name": "Triceps cable pushdown",
+        "unit": "kg",
+        "notes": ""
+      }
+    ],
+    "Bicep": [
+      {
+        "id": "demo-default-Bicep-0",
+        "name": "Barbell curl",
+        "unit": "kg",
+        "notes": ""
+      }
+    ],
+    "Legs": [
+      {
+        "id": "demo-default-Legs-0",
+        "name": "Squat",
+        "unit": "kg",
+        "notes": ""
+      },
+      {
+        "id": "demo-default-Legs-1",
+        "name": "Romanian deadlift",
+        "unit": "kg",
+        "notes": ""
+      }
+    ],
+    "Shoulders": [
+      {
+        "id": "demo-default-Shoulders-0",
+        "name": "Seated shoulder press",
+        "unit": "kg",
+        "notes": ""
+      }
+    ],
+    "Abs": [
+      {
+        "id": "demo-default-Abs-0",
+        "name": "Cable crunch",
+        "unit": "kg",
+        "notes": ""
+      }
+    ]
+  }
+}
