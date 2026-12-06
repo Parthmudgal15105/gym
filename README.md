@@ -46,6 +46,8 @@ The builds I submitted were a web app inside a native shell. While they were in 
 - Use Homebrew:
 
   ```sh
+  brew tap parthmudgal15105/tap
+  brew trust parthmudgal15105/tap   # Homebrew 7+ asks once for any third-party tap
   brew install --cask parthmudgal15105/tap/gym
   ```
 
